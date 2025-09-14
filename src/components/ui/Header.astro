@@ -1,0 +1,14 @@
+---
+interface Props {
+	user?: string;
+}
+
+const { user = 'default' } = Astro.props;
+---
+
+<header class='bg-gray-800 text-white p-4'>
+	<div class='flex items-center justify-between max-width'>
+		<h2>This is the header</h2>
+		<p>{user}</p>
+	</div>
+</header>
